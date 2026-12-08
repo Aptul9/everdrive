@@ -48,5 +48,5 @@
     <footer class="panel-footer"><span>EVER<b>DRIVE</b></span><span>{% if anonymous_mode %}Condivisioni temporanee{% else %}Il tuo archivio personale{% endif %}</span></footer>
   </main>
 </div>
-<dialog id="delete-dialog"><form method="dialog"><div class="small-icon danger-icon"><svg><use href="#i-trash"/></svg></div><h2>Eliminare il file?</h2><p id="delete-name"></p><p class="muted">Il file verrà eliminato definitivamente.</p><div class="dialog-actions"><button value="cancel" class="secondary">Annulla</button><button id="confirm-delete" value="delete" class="danger">Elimina</button></div></form></dialog>
+<dialog id="delete-dialog" aria-labelledby="delete-title"><form method="dialog"><div class="small-icon danger-icon"><svg><use href="#i-trash"/></svg></div><h2 id="delete-title">Eliminare il file?</h2><p id="delete-name"></p><p class="muted">Il file verrà eliminato definitivamente.</p><div class="dialog-actions"><button value="cancel" class="secondary">Annulla</button><button id="confirm-delete" value="delete" class="danger">Elimina</button></div></form></dialog>
 {% endblock %}
